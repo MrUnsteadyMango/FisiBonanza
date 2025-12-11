@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "645096782762",
+    "project_id": "fisibonanza",
+    "storage_bucket": "fisibonanza.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:645096782762:android:b09f6ca5410e22b24c09d3",
+        "android_client_info": {
+          "package_name": "com.example.fisibonanza"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBn4m_REIwJH6cc9osbnoFsWR9ia1mgx2w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
